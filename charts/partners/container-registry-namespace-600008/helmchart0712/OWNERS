@@ -1,0 +1,9 @@
+chart:
+  name: helmchart0712
+  shortDescription: unknown
+providerDelivery: false
+publicPgpKey: unknown
+users: []
+vendor:
+  label: container-registry-namespace-600008
+  name: INFO PROJEKT IT SP Z O O
