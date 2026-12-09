@@ -1,0 +1,11 @@
+chart:
+  name: helm-chart-2027
+  shortDescription: unknown
+providerDelivery: true
+publicPgpKey: unknown
+users:
+- githubUsername: opcert
+- githubUsername: lslavkov
+vendor:
+  label: tekton-automation-2027
+  name: Testing company
