@@ -4931,6 +4931,38 @@ entries:
     urls:
     - N/A
     version: 0.22.13
+  - annotations:
+      charts.openshift.io/digest: sha256:49ff085a6d1e7a0edb266630ced6ed73e7de4eb279a3520dfd2684f176720523
+      charts.openshift.io/lastCertifiedTimestamp: '2026-12-28T18:04:18.251758+01:00'
+      charts.openshift.io/name: helm-chart-2027
+      charts.openshift.io/providerType: partner
+      charts.openshift.io/submissionTimestamp: '2026-12-28T17:07:17.292405+00:00'
+      charts.openshift.io/supportedOpenShiftVersions: '>=4.14'
+      charts.openshift.io/testedOpenShiftVersion: '4.23'
+    apiVersion: v2
+    appVersion: 1.17.2
+    description: Official HashiCorp Vault Chart
+    digest: 56f4f6b07ea49f657df19b38b62a9fbc1829e9cea397d4da83834e0b27a67402
+    home: https://www.vaultproject.io
+    icon: https://github.com/hashicorp/vault/raw/f22d202cde2018f9455dec755118a9b84586e082/Vault_PrimaryLogo_Black.png
+    keywords:
+    - vault
+    - security
+    - encryption
+    - secrets
+    - management
+    - automation
+    - infrastructure
+    kubeVersion: '>= 1.27.0'
+    name: helm-chart-2027
+    sources:
+    - https://github.com/hashicorp/vault
+    - https://github.com/hashicorp/vault-helm
+    - https://github.com/hashicorp/vault-k8s
+    - https://github.com/hashicorp/vault-csi-provider
+    urls:
+    - N/A
+    version: 0.22.14
   helm-chart-ocp413:
   - annotations:
       charts.openshift.io/digest: sha256:3cf2f74c108238e63657752c0b1974cc12ae2531b61f442e7ab54ec2d8658753
@@ -18188,4 +18220,4 @@ entries:
     urls:
     - N/A
     version: 0.26.2
-generated: '2026-12-27T17:10:07.942348+00:00'
+generated: '2026-12-28T17:07:17.183959+00:00'
